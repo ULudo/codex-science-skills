@@ -49,6 +49,8 @@ Check for:
 - Figures and tables introduced before interpretation and discussed with specific takeaways.
 - Acronyms defined on first use and used consistently afterward.
 - Grammar, punctuation, hyphenation, capitalization, and notation consistency.
+- Artifact-language leaks: main manuscript prose must not contain local file paths, source filenames, shell commands, build-system details, repository-relative paths, internal audit filenames, raw result filenames, or implementation-only terms unless they are explicitly required in an artifact availability statement, appendix, supplementary-material section, or reproducibility checklist.
+- Deliverable-format mismatch: if the requested paper format is Markdown, Word, plain text, journal LaTeX, or another format, flag any manuscript or generated output that uses a different primary format or leaks syntax from another format, such as LaTeX commands in Markdown or Markdown table syntax in LaTeX.
 
 ## Uncertainty Rule
 
@@ -64,8 +66,9 @@ Return the review in this order:
 4. `Section-level comments`: concise notes by section, including missing transitions, redundant content, misplaced background, or unclear paragraph purpose.
 5. `Line-level or sentence-level suggestions`: rewrite candidates for awkward, verbose, ambiguous, or non-peer-review-ready sentences.
 6. `Terminology and style consistency`: inconsistent terms, acronyms, tense shifts, and notation style issues.
-7. `Suggested rewrites`: polished alternatives for the abstract, contribution paragraph, topic sentences, or transitions when useful.
-8. `Unresolved support problems`: prose that cannot be safely rewritten until evidence or citations are clarified.
+7. `Artifact-language and format issues`: local paths, source/build filenames, commands, internal artifact references, or wrong-format syntax that should be removed from the main paper or moved to supplementary material.
+8. `Suggested rewrites`: polished alternatives for the abstract, contribution paragraph, topic sentences, or transitions when useful.
+9. `Unresolved support problems`: prose that cannot be safely rewritten until evidence or citations are clarified.
 
 ## Rewrite Rules
 
